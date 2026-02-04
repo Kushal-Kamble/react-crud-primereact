@@ -1,0 +1,74 @@
+{
+  "users": [
+    {
+      "id": "2",
+      "name": "Jane Smith",
+      "username": "janesmith",
+      "email": "jane@example.com",
+      "age": 22
+    },
+    {
+      "id": "3",
+      "name": "Sam Wilson",
+      "username": "samwilson",
+      "email": "sam@example.com",
+      "age": 23
+    },
+    {
+      "id": "4",
+      "name": "Alice Johnson",
+      "username": "alicej",
+      "email": "alice@example.com",
+      "age": 28
+    },
+    {
+      "id": "5",
+      "name": "Bob Brown",
+      "username": "bobbrown",
+      "email": "bob@example.com",
+      "age": 30
+    },
+    {
+      "id": "6",
+      "name": "Sarah Davis",
+      "username": "sarahd",
+      "email": "sarah@example.com",
+      "age": 22
+    },
+    {
+      "id": "7",
+      "email": "kushal.kamble@com",
+      "username": "kushalkamble",
+      "name": "Kushal Kamble",
+      "age": 28
+    },
+    {
+      "id": "8",
+      "name": "Michael Lee",
+      "username": "mikelee",
+      "email": "mike@example.com",
+      "age": 27
+    },
+    {
+      "id": "9",
+      "email": "wyhemudus@mailinator.com",
+      "username": "reryr",
+      "name": "Aimee Miles",
+      "age": 12
+    },
+    {
+      "id": "0109",
+      "age": 48,
+      "email": "japedefox@mailinator.com",
+      "username": "bydyge",
+      "name": "Piper Howell"
+    },
+    {
+      "age": 99,
+      "email": "kute@mailinator.com",
+      "username": "syrycy",
+      "name": "Debra Gonzalez",
+      "id": "0bff"
+    }
+  ]
+}
